@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robert Nguiffo | Software Developer & Data Analyst</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use the Inter font and a modern color palette -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        :root {
+            --primary-color: #10b981; /* Emerald 500 */
+            --secondary-color: #1f2937; /* Gray 800 */
+            --text-color: #374151; /* Gray 700 */
+            --bg-color: #f9fafb; /* Gray 50 */
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+        .header-bg {
+            background-color: var(--secondary-color);
+        }
+        .primary-text {
+            color: var(--primary-color);
+        }
+        .primary-bg {
+            background-color: var(--primary-color);
+        }
+        .section-header {
+            border-left: 4px solid var(--primary-color);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac', 400: '#4ade80',
+                            500: '#10b981', 600: '#059669', 700: '#047857', 800: '#065f46', 900: '#064e3b',
+                            950: '#022c22'
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Hero Section -->
+    <header class="header-bg shadow-lg">
+        <div class="container mx-auto px-4 py-8 sm:py-12 text-white">
+            <div class="flex flex-col items-center sm:flex-row sm:justify-between">
+                <div>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Robert Nguiffo</h1>
+                    <p class="text-primary-300 text-xl mt-2">Software Developer | Data Analyst | SCU '27</p>
+                </div>
+                <!-- Contact Links -->
+                <div class="mt-4 sm:mt-0 space-y-2 sm:space-y-0 sm:space-x-6 text-center sm:text-right text-sm">
+                    <p class="hover:text-primary-500 transition duration-300">Santa Clara, CA</p>
+                    <a href="mailto:robertnguiffo794@gmail.com" class="block sm:inline hover:text-primary-500 transition duration-300">robertnguiffo794@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/robert-nguiffo-a7313a250/" target="_blank" class="block sm:inline primary-text font-medium hover:underline transition duration-300">LinkedIn Profile</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12 space-y-16">
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2 class="text-3xl font-bold mb-8 section-header pl-4">Technical Skills</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Languages -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-xl font-semibold primary-text mb-3">Languages</h3>
+                    <p class="text-gray-600">JavaScript/TypeScript, Python, SQL, R, C, C++, Java, PHP, HTML/CSS</p>
+                </div>
+
+                <!-- Frameworks & Libraries -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-xl font-semibold primary-text mb-3">Frameworks & Libraries</h3>
+                    <p class="text-gray-600">React, Node.js, Express.js, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, Matplotlib</p>
+                </div>
+
+                <!-- Databases & Cloud -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-xl font-semibold primary-text mb-3">Databases & Cloud</h3>
+                    <p class="text-gray-600">MongoDB, Snowflake, Mongoose</p>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-xl font-semibold primary-text mb-3">Tools & Platforms</h3>
+                    <p class="text-gray-600">Git, ServiceNow, Tableau, Power BI, Jupyter, Postman, dbt, Airflow, REST/JSON APIs</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2 class="text-3xl font-bold mb-8 section-header pl-4">Professional Experience</h2>
+            
+            <div class="space-y-10">
+
+                <!-- NNL Experience -->
+                <div class="p-6 bg-white rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800">Software Developer Intern</h3>
+                    <p class="text-lg primary-text font-medium mt-1">Naval Nuclear Laboratory (NNL) - Application Development Unit</p>
+                    <p class="text-sm text-gray-500 mt-1">Niskayuna, NY | June 2025 - Present</p>
+                    <ul class="list-disc ml-6 mt-4 text-gray-700 space-y-2">
+                        <li>Built a responsive ServiceNow Workspace in **UI Builder** for an appointment-scheduling/MDT tool, delivering a clean, desktop/mobile UX.</li>
+                        <li>Implemented the Appointment Calendar flow (filters, actions, real-time updates) using data resources, event handlers, and **Client Scripts (JavaScript, HTML/CSS)**.</li>
+                        <li>Applied role-based **ACLs** and scoped data access; added **Flow Designer** email notifications to keep users informed.</li>
+                    </ul>
+                </div>
+
+                <!-- Chando Global Group Experience -->
+                <div class="p-6 bg-white rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800">Data Analyst Intern</h3>
+                    <p class="text-lg primary-text font-medium mt-1">Chando Global Group</p>
+                    <p class="text-sm text-gray-500 mt-1">Charlotte, NC | June 2024 - Sep 2024</p>
+                    <ul class="list-disc ml-6 mt-4 text-gray-700 space-y-2">
+                        <li>Engineered scalable data pipelines using **SQL + dbt** to clean and integrate CRM and policy datasets into **Snowflake**.</li>
+                        <li>Applied **Python (Pandas, NumPy)** to build Monte Carlo simulations and forecasting models, optimizing business funding strategies.</li>
+                        <li>Automated ETL workflows with **Airflow** and delivered interactive dashboards in **Tableau/Power BI**.</li>
+                    </ul>
+                </div>
+
+                <!-- Webacy Experience -->
+                <div class="p-6 bg-white rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800">Security and Data Analyst</h3>
+                    <p class="text-lg primary-text font-medium mt-1">Webacy</p>
+                    <p class="text-sm text-gray-500 mt-1">San Francisco, CA | May 2024 - June 2024</p>
+                    <ul class="list-disc ml-6 mt-4 text-gray-700 space-y-2">
+                        <li>Developed **SQL + Tableau** dashboards for 500+ smart contract vulnerabilities.</li>
+                        <li>Performed **Python-based pattern recognition** to enhance blockchain threat detection.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2 class="text-3xl font-bold mb-8 section-header pl-4">Key Projects</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- WaveOps Project -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:scale-[1.02] transition duration-300">
+                    <h3 class="text-2xl font-bold text-gray-800">WaveOps - Event Planner & Kit Allocator</h3>
+                    <p class="text-sm primary-text font-medium mt-1 mb-3">Python (scikit-learn, XGBoost, PuLP), FastAPI, Streamlit, Google Sheets API</p>
+                    <ul class="list-disc ml-6 text-gray-700 space-y-2">
+                        <li>Developed **demand-forecasting models** in Python using demographic & seasonal data.</li>
+                        <li>Optimized a **linear programming model (PuLP)** for kit allocation under inventory and budget constraints.</li>
+                        <li>Deployed an interactive **FastAPI + Streamlit dashboard** integrated with Google Sheets API for real-time operations.</li>
+                    </ul>
+                </div>
+
+                <!-- HoopIQ Project -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:scale-[1.02] transition duration-300">
+                    <h3 class="text-2xl font-bold text-gray-800">HoopIQ - AI Basketball Training Assistant</h3>
+                    <p class="text-sm primary-text font-medium mt-1 mb-3">Python, JavaScript, React, Flask, TensorFlow, RESTful APIs</p>
+                    <ul class="list-disc ml-6 text-gray-700 space-y-2">
+                        <li>Built a **full-stack AI coaching app** combining **TensorFlow ML models** (shot success prediction) with a **React/Flask** web app.</li>
+                        <li>Designed **REST APIs** to integrate model predictions into a real-time dashboard tracking performance trends.</li>
+                        <li>Provides personalized drill recommendations based on skill progression.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education & Leadership Section -->
+        <section id="education-leadership">
+            <h2 class="text-3xl font-bold mb-8 section-header pl-4">Education & Development</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Education -->
+                <div class="p-6 bg-white rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold text-gray-800">Santa Clara University</h3>
+                    <p class="text-lg primary-text font-medium mt-1">Bachelor of Engineering, Computer Science and Engineering</p>
+                    <p class="text-sm text-gray-500 mt-1">Expected June 2027 | Santa Clara, CA</p>
+                    <p class="mt-3 text-gray-700 font-semibold">Relevant Coursework:</p>
+                    <p class="text-sm text-gray-600">Data Structures and Algorithms, Object-Oriented Programming, Advanced Programming, Theory of Algorithms, Embedded Systems, Discrete Mathematics, Logic Design, Statistics (In Progress), Linear Algebra (In Progress)</p>
+                </div>
+
+                <!-- Leadership -->
+                <div class="p-6 bg-white rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold text-gray-800">Leadership & Development</h3>
+                    <ul class="mt-3 text-gray-700 space-y-4">
+                        <li>
+                            <p class="font-semibold">SEO Tech Career Program (FCT)</p>
+                            <p class="text-sm text-gray-600">Participant | Completed industry-specific technical training, coding assessments, and mock interviews.</p>
+                        </li>
+                        <li>
+                            <p class="font-semibold">StreetCode Academy</p>
+                            <p class="text-sm text-gray-600">Mentor | Mentoring middle school students in C and C++, guiding project-based learning.</p>
+                        </li>
+                        <li>
+                            <p class="font-semibold">Wave Mission Team</p>
+                            <p class="text-sm text-gray-600">Lead Food Distributor | Organized large-scale food and essential item distribution across Bay Area communities.</p>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="header-bg mt-12">
+        <div class="container mx-auto px-4 py-6 text-center text-sm text-primary-300">
+            <p>&copy; 2026 Robert Nguiffo. All rights reserved.</p>
+            <p class="mt-1">Built with HTML and Tailwind CSS.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
